@@ -7,14 +7,6 @@ type MobileCarouselProps = {
   tone?: 'light' | 'dark';
 };
 
-const withBreakpoint = (className: string) =>
-  className
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean)
-    .map((cls) => (/^[a-z0-9-]+:/.test(cls) ? cls : `md:${cls}`))
-    .join(' ');
-
 export function MobileCarousel({ children, label, className, tone = 'light' }: MobileCarouselProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const items = Children.toArray(children);
@@ -72,7 +64,7 @@ export function MobileCarousel({ children, label, className, tone = 'light' }: M
         className={[
           'no-scrollbar max-md:flex max-md:items-stretch max-md:gap-4 max-md:overflow-x-auto max-md:snap-x max-md:snap-mandatory max-md:-mx-6 max-md:scroll-px-6 max-md:px-6 max-md:pb-2',
           reduceMotion ? '' : 'max-md:scroll-smooth',
-          withBreakpoint(className),
+          className,
         ].filter(Boolean).join(' ')}
       >
         {items.map((child, itemIndex) => (
