@@ -32,7 +32,7 @@ export const DEFAULT_OG_IMAGE =
 const GOUTTE_OG_IMAGE =
   'https://res.cloudinary.com/dyiup6v5x/image/upload/c_crop,x_0,y_233,w_2247,h_2025/a_hflip/c_fill,w_1200,h_630,f_jpg,q_auto/v1794245866/profil_piyucu.jpg';
 
-const LASTMOD = '2026-11-16';
+const LASTMOD = '2026-12-14';
 
 type SeoEntry = {
   path: string;
