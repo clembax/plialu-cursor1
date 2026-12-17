@@ -56,7 +56,7 @@ export function AProposPage(props: {
                     <ArrowRight aria-hidden="true" size={16} />
                   </button>
                 </div>
-                <img src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771522416/APROPOS-1200px_wkguv2.webp" className="w-full aspect-[4/3] object-cover rounded-[20px]" alt="Atelier de production Plialu à Lyon" loading="lazy" />
+                <img src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771522416/APROPOS-1200px_wkguv2.webp" className="w-full aspect-[4/3] object-cover rounded-[20px]" alt="Atelier de production PLIALU près de Lyon" loading="lazy" />
               </div>
             </div>
           </section>
@@ -100,7 +100,7 @@ export function AProposPage(props: {
           <section className="relative selection-brand py-16 md:py-32" style={{ background: 'linear-gradient(to bottom, #0b1e26 0%, #071318 100%)' }}>
             <div className="mx-auto max-w-7xl px-6">
               <div className="h-px bg-white/10" />
-              <p className="sr-only">PLIALU, atelier de façonnage métallique implanté en Rhône-Alpes, intervient sur toute la France, Corse comprise, ainsi qu'en Belgique et en Suisse.</p>
+              <p className="sr-only">PLIALU, entreprise de pliage et thermolaquage près de Lyon, intervient sur toute la France, Corse comprise, ainsi qu'en Belgique et en Suisse.</p>
               <div className="grid items-start gap-10 pb-0 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.3fr)] lg:grid-rows-[auto_1fr] lg:gap-x-16 lg:gap-y-10">
                 <h2 className={`${DS.H2} text-white [text-wrap:balance] lg:col-start-1 lg:row-start-1`}>
                   Des chantiers partout en France

@@ -246,7 +246,7 @@ export function ExpertisesPage(props: {
                             tone="light"
                             className={`${DS.LEAD_LIGHT} mt-6 max-md:mt-0 max-md:text-sm max-md:leading-snug`}
                             lead="Conditionnement rigoureux sur palettes sur-mesure pour prévenir toute déformation."
-                            rest=" Nous assurons la traçabilité et le respect des flux tendus pour livrer vos chantiers partout en Europe dans les délais convenus."
+                            rest=" Nous assurons la traçabilité et le respect des flux tendus pour livrer vos chantiers en France, en Belgique et en Suisse dans les délais convenus."
                           />
                         )}
                         {exp.materials && (

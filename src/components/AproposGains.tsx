@@ -42,7 +42,7 @@ const ENGAGEMENTS = [
     text: "Déroulage, thermolaquage, pliage et assemblage se font dans nos ateliers. Aucune étape ne dépend d'un sous-traitant\u00A0: pas de délai caché entre deux prestataires.",
     chips: ['Process intégré', 'Sans sous-traitance'],
     img: { v: 'v1773075246', s800: 'De%CC%81roulage-800px_qz2nnx.webp', s1200: 'De%CC%81roulage-1200px_e0hd8r.webp', s1600: 'De%CC%81roulage-1600px_plmy5l.webp' },
-    alt: "Bobines de métal stockées dans l'atelier PLIALU avant déroulage, façonnage métallique intégré en Rhône-Alpes",
+    alt: "Bobines de métal stockées dans l'atelier PLIALU avant déroulage, près de Lyon",
   },
   {
     id: 'mesure',

@@ -17,7 +17,7 @@ export function MentionsLegalesPage() {
               <h1 className={`${DS.H1_DETAIL} text-white`}>Mentions légales</h1>
               <div className="prose prose-invert max-w-none text-white/[0.78] leading-[1.65]">
                 <h2 className="font-display text-2xl font-bold tracking-tight text-white mt-8 mb-4 text-balance">1. Éditeur du site</h2>
-                <p>Le site www.plialu.fr est édité par la société PLIALU, spécialisée dans le façonnage métallique industriel.</p>
+                <p>Le site www.plialu.fr est édité par la société PLIALU, spécialisée dans le pliage et le thermolaquage de pièces métalliques.</p>
                 <p><strong>Forme juridique :</strong> Société par Actions Simplifiée Unipersonnelle (S.A.S.U.)</p>
                 <p><strong>Capital social :</strong> 50 000 €</p>
                 <p><strong>SIRET :</strong> 498 363 001 00039</p>

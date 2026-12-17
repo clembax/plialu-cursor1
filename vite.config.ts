@@ -8,6 +8,9 @@ export default defineConfig(({ mode }) => {
       server: {
         port: 3000,
       },
+      define: {
+        __BUILD_YEAR__: JSON.stringify(String(new Date().getFullYear())),
+      },
       plugins: [react()],
       resolve: {
         alias: {

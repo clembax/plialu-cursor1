@@ -53,7 +53,7 @@
       id: "logistique-expedition",
       title: "Logistique",
       tag: "Logistique",
-      text: "Conditionnement rigoureux sur palettes sur-mesure pour prévenir toute déformation. Nous assurons la traçabilité et le respect des flux tendus pour livrer vos chantiers partout en Europe dans les délais convenus.",
+      text: "Conditionnement rigoureux sur palettes sur-mesure pour prévenir toute déformation. Nous assurons la traçabilité et le respect des flux tendus pour livrer vos chantiers en France, en Belgique et en Suisse dans les délais convenus.",
       img: "https://res.cloudinary.com/dyiup6v5x/image/upload/v1780325092/Logistique-1200px_evnw9s.webp",
       alt: "Expédition sécurisée de panneaux métalliques protégés",
       materials: "",

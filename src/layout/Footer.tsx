@@ -62,7 +62,7 @@ export function Footer() {
 
           {/* Bottom -- Legal Links */}
           <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-5">
-            <span className="text-[10px] text-white/30 font-bold uppercase tracking-[0.2em]">© 2025 PLIALU SAS. TOUS DROITS RÉSERVÉS</span>
+            <span className="text-[10px] text-white/30 font-bold uppercase tracking-[0.2em]">{`© ${__BUILD_YEAR__} PLIALU SAS. TOUS DROITS RÉSERVÉS`}</span>
             <div className="flex gap-6 text-[10px] text-white/30 font-bold uppercase tracking-[0.2em] flex-wrap justify-center md:justify-end">
               <Link to="/mentions-legales" className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50 hover:text-[#E2FD48] transition-colors duration-150 text-left">Mentions légales</Link>
               <Link to="/politique-confidentialite" className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50 hover:text-[#E2FD48] transition-colors duration-150 text-left">Politique de confidentialité</Link>

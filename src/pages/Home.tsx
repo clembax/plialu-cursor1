@@ -76,7 +76,7 @@ export function HomePage(props: {
               <div className="mt-0 grid grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1.5fr] border-t border-b border-white/[0.12] max-lg:[&>*:nth-last-child(-n+2)]:border-b-0">
                 <div className="py-7 pr-4 lg:px-8 lg:first:pl-0 lg:last:pr-0 border-b border-white/[0.08] lg:border-b-0 lg:border-r">
                   <span className={`${DS.STAT_NUMBER} text-white`}>20 <span className="text-lg font-semibold text-white/50 tracking-normal">ans</span></span>
-                  <p className="mt-2.5 text-[13px] leading-snug text-white/50">d'expertise en façonnage métallique</p>
+                  <p className="mt-2.5 text-[13px] leading-snug text-white/50">d'expertise en pliage et thermolaquage</p>
                 </div>
                 <div className="py-7 pr-4 lg:px-8 lg:first:pl-0 lg:last:pr-0 border-b border-white/[0.08] lg:border-b-0 lg:border-r">
                   <span className={`${DS.STAT_NUMBER} text-white`}>7 000 <span className="text-lg font-semibold text-white/50 tracking-normal">m²</span></span>
@@ -368,7 +368,7 @@ export function HomePage(props: {
                   <img
                     src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771522416/APROPOS-1200px_wkguv2.webp"
                     className={`w-full h-full object-cover opacity-80 ${DS.CARD_IMG_ZOOM}`}
-                    alt="Vue extérieure de l'usine Plialu, entreprise de métallurgie et façonnage en Rhône-Alpes"
+                    alt="Usine PLIALU de pliage et thermolaquage à Civrieux, près de Lyon, vue de l'extérieur"
                     loading="lazy"
                   />
                 </div>
