@@ -17,6 +17,10 @@
   RewriteEngine On
   RewriteBase /
 
+  # www vers le domaine principal, chemin et paramètres conservés
+  RewriteCond %{HTTP_HOST} ^www\.plialu\.fr$ [NC]
+  RewriteRule ^(.*)$ https://plialu.fr/$1 [R=301,L]
+
   # Ancienne URL de la page Solutions
   RewriteRule ^solutions-temporaire/?$ /solutions [R=301,L]
 
