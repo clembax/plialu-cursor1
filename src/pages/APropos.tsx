@@ -56,7 +56,16 @@ export function AProposPage(props: {
                     <ArrowRight aria-hidden="true" size={16} />
                   </button>
                 </div>
-                <img src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771522416/APROPOS-1200px_wkguv2.webp" className="w-full aspect-[4/3] object-cover rounded-[20px]" alt="Atelier de production PLIALU près de Lyon" loading="lazy" />
+                <img
+                  src="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_1200/v1797589099/plialu.exterieur_lo6hr3.webp"
+                  srcSet="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_800/v1797589099/plialu.exterieur_lo6hr3.webp 800w, https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_1200/v1797589099/plialu.exterieur_lo6hr3.webp 1200w, https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_1600/v1797589099/plialu.exterieur_lo6hr3.webp 1600w"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  width={1800}
+                  height={1200}
+                  className="w-full aspect-[4/3] object-cover rounded-[20px]"
+                  alt="Usine intégrée PLIALU à Civrieux, près de Lyon : bâtiments du déroulage, du pliage et du thermolaquage"
+                  loading="lazy"
+                />
               </div>
             </div>
           </section>

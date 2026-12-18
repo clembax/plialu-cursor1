@@ -366,7 +366,11 @@ export function HomePage(props: {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                 <div className="group relative rounded-[20px] overflow-hidden aspect-[4/3] border border-white/10 bg-[#071318] order-2 lg:order-1 shadow-2xl">
                   <img
-                    src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771522416/APROPOS-1200px_wkguv2.webp"
+                    src="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_1200/v1797589099/plialu.exterieur_lo6hr3.webp"
+                    srcSet="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_800/v1797589099/plialu.exterieur_lo6hr3.webp 800w, https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_1200/v1797589099/plialu.exterieur_lo6hr3.webp 1200w, https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,c_limit,w_1600/v1797589099/plialu.exterieur_lo6hr3.webp 1600w"
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    width={1800}
+                    height={1200}
                     className={`w-full h-full object-cover opacity-80 ${DS.CARD_IMG_ZOOM}`}
                     alt="Usine PLIALU de pliage et thermolaquage à Civrieux, près de Lyon, vue de l'extérieur"
                     loading="lazy"
