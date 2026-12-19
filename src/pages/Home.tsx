@@ -8,9 +8,11 @@ import { PROJECTS } from '../../projects';
 import { expertisesDetails, processCardDescriptions } from '../data/expertises';
 import { MobileCarousel } from '../components/MobileCarousel';
 import { LeadText } from '../components/LeadText';
+import { CountUp } from '../components/CountUp';
 import { homeProjects } from '../data/homeProjects';
 import { RAL_APERCU } from '../data/ral';
 import { setHeroCtaVisible } from '../heroCtaStore';
+import { useHeroCard } from '../hooks/useHeroCard';
 
 export function HomePage(props: {
   goContactForm: () => void;
@@ -21,6 +23,10 @@ export function HomePage(props: {
 }) {
   const { goContactForm, openProject, teaserVideoRef, portfolioYearMin, portfolioYearMax } = props;
   const heroCtaRef = useRef<HTMLButtonElement>(null);
+  const heroSectionRef = useRef<HTMLElement>(null);
+  const heroImageRef = useRef<HTMLDivElement>(null);
+  const heroTextRef = useRef<HTMLDivElement>(null);
+  useHeroCard(heroSectionRef, heroImageRef, heroTextRef);
   useEffect(() => {
     const cta = heroCtaRef.current;
     if (!cta) return;
@@ -39,26 +45,28 @@ export function HomePage(props: {
   return (
         <>
           {/* 1. HERO SECTION (DARK) */}
-          <section className="relative w-full overflow-hidden" style={{ minHeight: '100svh' }}>
-            <div className="absolute inset-0 z-0">
+          <section ref={heroSectionRef} className="relative w-full overflow-hidden bg-[#071318]" style={{ minHeight: '100svh' }}>
+            <div ref={heroImageRef} className="absolute inset-0 z-0">
               <picture>
                 <source media="(max-width: 800px)" srcSet="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771414327/Hero-800px_emwjxr.webp" />
                 <source media="(max-width: 1200px)" srcSet="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771414327/Hero-1200px_vuuw2q.webp" />
-                <img src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771414327/Hero-1600px_zpvubh.webp" className="w-full h-full object-cover" loading="eager" alt="L'expertise métallique industrielle PLIALU" />
+                <img src="https://res.cloudinary.com/dyiup6v5x/image/upload/v1771414327/Hero-1600px_zpvubh.webp" className="hero-settle h-full w-full object-cover" loading="eager" alt="L'expertise métallique industrielle PLIALU" />
               </picture>
-              <div className="absolute inset-0 z-10 bg-gradient-to-b from-[#0e2a33]/70 to-[#071318]/90"></div>
-              <div className="absolute inset-x-0 bottom-0 h-full z-20 pointer-events-none" style={{ background: 'linear-gradient(180deg, rgba(7, 19, 24, 0) 0%, rgba(7, 19, 24, 0.10) 60%, rgba(7, 19, 24, 0.55) 85%, #071318 100%)' }}></div>
+              <div className="hero-veil-in absolute inset-0 z-10 bg-gradient-to-b from-[#0e2a33]/70 to-[#071318]/90"></div>
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-full" style={{ background: 'linear-gradient(180deg, rgba(7, 19, 24, 0) 0%, rgba(7, 19, 24, 0.10) 60%, rgba(7, 19, 24, 0.55) 85%, #071318 100%)' }}></div>
             </div>
-            <div className="relative z-30 w-full max-w-7xl mx-auto px-6 pt-48 md:pt-[272px] pb-16">
-              <div className="max-w-7xl animate-fade-up">
+            <div ref={heroTextRef} className="relative z-30 w-full max-w-7xl mx-auto px-6 pt-48 md:pt-[272px] pb-16">
+              <div className="max-w-7xl">
                 <div className="mb-16 md:mb-24">
                   <h1 className={`${DS.H1} text-white`}>
-                    <span className="block">SOLUTIONS MÉTALLIQUES <span className="whitespace-nowrap">SUR MESURE</span></span>
-                    <span className="block">pour l'enveloppe du bâtiment</span>
+                    <span className="hero-rise block" style={{ '--d': '0.35s' } as React.CSSProperties}>SOLUTIONS MÉTALLIQUES <span className="whitespace-nowrap">SUR MESURE</span></span>
+                    <span className="hero-rise block" style={{ '--d': '0.45s' } as React.CSSProperties}>pour l'enveloppe du bâtiment</span>
                   </h1>
-                  <LeadText tone="dark" className={`${DS.LEAD_DARK} mt-6 md:max-w-[45rem]`} lead="PLIALU conçoit, plie et thermolaque sur mesure les pièces en aluminium et en acier de l'enveloppe du bâtiment, dans son usine intégrée près de Lyon." rest=" Qualité, coûts et délais sont maîtrisés de bout en bout, pour chaque projet." />
+                  <div className="hero-rise" style={{ '--d': '0.6s' } as React.CSSProperties}>
+                    <LeadText tone="dark" className={`${DS.LEAD_DARK} mt-6 md:max-w-[45rem]`} lead="PLIALU conçoit, plie et thermolaque sur mesure les pièces en aluminium et en acier de l'enveloppe du bâtiment, dans son usine intégrée près de Lyon." rest=" Qualité, coûts et délais sont maîtrisés de bout en bout, pour chaque projet." />
+                  </div>
                 </div>
-                <div className="flex flex-col xl:flex-row items-start xl:items-center gap-4 xl:gap-8">
+                <div className="hero-rise flex flex-col xl:flex-row items-start xl:items-center gap-4 xl:gap-8" style={{ '--d': '0.75s' } as React.CSSProperties}>
                   <button ref={heroCtaRef} onClick={goContactForm} className={`${DS.BTN_PRIMARY} w-full sm:w-auto`}>Demander un devis</button>
                   <ul className="flex flex-col gap-1.5 text-sm font-normal leading-5 text-white/70 xl:flex-row xl:items-center xl:gap-6">
                     <li>Réponse sous 48&nbsp;h</li>
@@ -68,22 +76,22 @@ export function HomePage(props: {
                 </div>
               </div>
             </div>
-            <ScrollCue tone="dark" />
+            <ScrollCue tone="dark" className="hero-rise" style={{ '--d': '1.1s' } as React.CSSProperties} />
           </section>
 
           <div className="bg-[#071318]">
             <div className="max-w-7xl mx-auto px-6">
               <div className="mt-0 grid grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1.5fr] border-t border-b border-white/[0.12] max-lg:[&>*:nth-last-child(-n+2)]:border-b-0">
                 <div className="py-7 pr-4 lg:px-8 lg:first:pl-0 lg:last:pr-0 border-b border-white/[0.08] lg:border-b-0 lg:border-r">
-                  <span className={`${DS.STAT_NUMBER} text-white`}>20 <span className="text-lg font-semibold text-white/50 tracking-normal">ans</span></span>
+                  <span className={`${DS.STAT_NUMBER} text-white`}><CountUp value={20} /> <span className="text-lg font-semibold text-white/50 tracking-normal">ans</span></span>
                   <p className="mt-2.5 text-[13px] leading-snug text-white/50">d'expertise en pliage et thermolaquage</p>
                 </div>
                 <div className="py-7 pr-4 lg:px-8 lg:first:pl-0 lg:last:pr-0 border-b border-white/[0.08] lg:border-b-0 lg:border-r">
-                  <span className={`${DS.STAT_NUMBER} text-white`}>7 000 <span className="text-lg font-semibold text-white/50 tracking-normal">m²</span></span>
+                  <span className={`${DS.STAT_NUMBER} text-white`}><CountUp value={7000} /> <span className="text-lg font-semibold text-white/50 tracking-normal">m²</span></span>
                   <p className="mt-2.5 text-[13px] leading-snug text-white/50">d'ateliers de production</p>
                 </div>
                 <div className="py-7 pr-4 lg:px-8 lg:first:pl-0 lg:last:pr-0 border-white/[0.08] max-lg:border-b-0 lg:border-r">
-                  <span className={`${DS.STAT_NUMBER} text-white`}>3 <span className="text-lg font-semibold text-white/50 tracking-normal">lignes intégrées</span></span>
+                  <span className={`${DS.STAT_NUMBER} text-white`}><CountUp value={3} /> <span className="text-lg font-semibold text-white/50 tracking-normal">lignes intégrées</span></span>
                   <p className="mt-2.5 text-[13px] leading-snug text-white/50">Déroulage, thermolaquage, production</p>
                 </div>
                 <div className="py-7 pr-4 lg:px-8 lg:first:pl-0 lg:last:pr-0">
@@ -105,7 +113,6 @@ export function HomePage(props: {
               <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-20 items-center lg:items-stretch">
                 <div>
                   <div className="mb-16">
-                    <span className={`block mb-4 ${DS.EYEBROW_DARK}`}>PROCESS INTÉGRÉ</span>
                     <h2 className={`${DS.H2} text-white`}>Trois métiers sous le même toit</h2>
                     <LeadText tone="dark" className={`${DS.LEAD_DARK} mt-6`} lead="Chez PLIALU, le déroulage, le pliage et le thermolaquage se font dans la même usine, à Civrieux près de Lyon." rest=" Du bureau des méthodes à la livraison, avec un thermolaquage certifié Qualicoat et un pliage jusqu'à 4 m, chaque étape est réalisée en interne, sans sous-traitant entre deux opérations." />
                   </div>
@@ -202,7 +209,6 @@ export function HomePage(props: {
 
                 {/* Colonne droite : texte d'accroche */}
                 <div>
-                  <p className={`${DS.EYEBROW_DARK} mb-4`}>Visite d'usine</p>
                   <h2 className={`${DS.H2} text-white lg:w-[calc(100%+8px)]`}>L'usine PLIALU en vidéo</h2>
                   <p className={`${DS.BODY_DARK} mt-6`}>
                     Deux minutes pour voir nos lignes de déroulage, pliage et thermolaquage.
@@ -223,7 +229,6 @@ export function HomePage(props: {
             <div className={DS.CONTAINER}>
               <div className="mb-14 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
                 <div className="max-w-3xl">
-                  <p className={`mb-4 ${DS.EYEBROW_LIGHT}`}>NOS SOLUTIONS</p>
                   <h2 className={`${DS.H2} text-[#0E2A33]`}>Six domaines d'application pour l'enveloppe du bâtiment</h2>
                   <p className={`${DS.LEAD_LIGHT} mt-6`}>Enduit, bardage, ravalement, précadres, étanchéité et MOB&nbsp;: pliés et laqués par PLIALU près de Lyon.</p>
                 </div>
@@ -341,7 +346,6 @@ export function HomePage(props: {
             <div className="max-w-7xl mx-auto px-6">
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 max-md:mb-10">
                 <div className="max-w-2xl">
-                  <span className={`block mb-4 ${DS.EYEBROW_DARK}`}>PORTFOLIO COLLABORATIONS</span>
                   <h2 className={`${DS.H2} text-white`}>Façades en aluminium réalisées avec nos clients</h2>
                 </div>
                 <p className="text-[10px] font-extrabold tracking-[0.4em] text-white/50 uppercase">
@@ -378,7 +382,6 @@ export function HomePage(props: {
                 </div>
                 <div className="order-1 lg:order-2">
                   <div className="mb-16">
-                  <span className={`block mb-4 ${DS.EYEBROW_DARK}`}>À PROPOS</span>
                   <h2 className={`${DS.H2} text-white`}>Votre partenaire en pliage et thermolaquage</h2>
                   <LeadText tone="dark" className={`${DS.LEAD_DARK} mt-6`} lead="PLIALU fabrique les pièces pliées et laquées des façadiers, des entreprises de MOB et des entreprises du bâtiment." rest={<> Depuis <strong>son usine près de Lyon</strong>, elle accompagne vos chantiers en <strong>Auvergne-Rhône-Alpes</strong>, partout en France, en Belgique et en Suisse, avec 7 000 m² dédiés au pliage et au thermolaquage sur mesure.</>} />
                   </div>
@@ -393,7 +396,6 @@ export function HomePage(props: {
             <div className="relative z-10 max-w-7xl mx-auto px-6">
               <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-16 items-start">
                 <div>
-                  <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Contact</p>
                   <h2 className={`${DS.H2} text-[#0E2A33]`}>Un projet pour l'enveloppe du bâtiment&nbsp;?</h2>
                   <p className={`${DS.LEAD_LIGHT} mt-6`}>Plans, métrés ou simple question&nbsp;: l'équipe PLIALU vous répond sous 48 h, avec vos contraintes de chantier en tête.</p>
                   <div className="flex flex-wrap gap-4 mt-10">

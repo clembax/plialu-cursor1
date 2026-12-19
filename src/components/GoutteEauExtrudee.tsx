@@ -258,9 +258,6 @@ export const GoutteEauExtrudee: React.FC = () => {
 
           <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-14">
             <div>
-              <div className="mb-7 flex flex-wrap items-center gap-3.5">
-                <span className={DS.EYEBROW_DARK}>Solutions pour le ravalement de façade</span>
-              </div>
               <h1 className={`${DS.H1_DETAIL} mb-6 text-white`}>
                 <span className="block">Goutte d'eau</span>
                 <span className="block">extrudée</span>
@@ -303,7 +300,6 @@ export const GoutteEauExtrudee: React.FC = () => {
       <section className={`${DS.SECTION} bg-white`}>
         <div className={DS.CONTAINER}>
           <div className="mb-14 max-w-3xl">
-            <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Pourquoi une goutte d'eau</p>
             <h2 className={`${DS.H2} mb-6 text-[#0E2A33]`}>Rejet d'eau pour nez de dalle</h2>
             <p className={DS.LEAD_LIGHT}>
               Le profil écarte l'eau de ruissellement de la façade. Il limite les salissures et les coulures, et retarde la dégradation des ouvrages.
@@ -432,7 +428,6 @@ export const GoutteEauExtrudee: React.FC = () => {
       <section className={`${DS.SECTION} ${GRADIENT_DARK} text-white`}>
         <div className={DS.CONTAINER}>
           <div className="mb-12 max-w-3xl">
-            <p className={`${DS.EYEBROW_DARK} mb-4`}>Le système</p>
             <h2 className={`${DS.H2} mb-6 text-white`}>Un système complet</h2>
             <p className={DS.LEAD_DARK}>Accessoires préfabriqués en atelier.</p>
           </div>
@@ -475,7 +470,6 @@ export const GoutteEauExtrudee: React.FC = () => {
             ))}
 
             <article className={`${DS.CARD_DARK} flex flex-col p-5 pb-7`}>
-              <p className={`${DS.EYEBROW_DARK} mb-6`}>Accessoires</p>
               <div className="grid gap-6">
                 <div>
                   <h3 className={`${DS.H3} mb-2 text-white`}>Éclisse de jonction</h3>
@@ -494,7 +488,6 @@ export const GoutteEauExtrudee: React.FC = () => {
       {/* ================== 4. CARACTERISTIQUES ======================== */}
       <section className={`${DS.SECTION} bg-white`}>
         <div className={DS.CONTAINER}>
-          <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Données techniques</p>
           <h2 className={`${DS.H2} mb-16 max-md:mb-10 text-[#0E2A33]`}>Caractéristiques techniques</h2>
           <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
             <figure className="m-0 flex aspect-[2300/1972] items-center justify-center overflow-hidden rounded-[20px] border border-[#0E2A33]/[0.12] bg-white">
@@ -524,7 +517,6 @@ export const GoutteEauExtrudee: React.FC = () => {
       {/* ======================= 5. FINITIONS ========================== */}
       <section className={`${DS.SECTION} bg-[#F3F6F7]`}>
         <div className={DS.CONTAINER}>
-          <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Finitions</p>
           <h2 className={`${DS.H2} mb-16 max-md:mb-10 text-[#0E2A33]`}>Brut, anodisé ou laqué</h2>
           <div className="grid gap-6 md:grid-cols-3">
             <article className="rounded-[20px] bg-white p-5 pb-8">
@@ -584,7 +576,6 @@ export const GoutteEauExtrudee: React.FC = () => {
             </a>
 
             <div>
-              <p className={`${DS.EYEBROW_DARK} mb-4`}>Fiche technique</p>
               <h2 className={`${DS.H2} mb-8 text-white`}>Toute la fiche, en PDF</h2>
               <ul className="mb-6 grid list-none gap-3 p-0">
                 {PDF_CONTENT.map((t) => (
@@ -618,7 +609,6 @@ export const GoutteEauExtrudee: React.FC = () => {
       <section id="commande" className={`${DS.SECTION} scroll-mt-24 bg-white`}>
         <div className={DS.CONTAINER}>
           <div className="mb-12 max-w-3xl">
-            <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Commande</p>
             <h2 className={`${DS.H2} mb-6 text-[#0E2A33]`}>Demande de commande</h2>
             <p className={DS.LEAD_LIGHT}>
               Indiquez vos quantités et votre finition. Nous vous confirmons le prix et le délai sous 48 h.

@@ -27,9 +27,6 @@ export function ContactPage(props: {
             <div className="max-w-7xl mx-auto px-6 w-full">
               <div className="max-w-4xl">
                 <div className="mb-16">
-                <span className={`block mb-4 ${DS.EYEBROW_LIGHT}`}>
-                  ÉCHANGER SUR VOTRE PROJET
-                </span>
                 <h1 className={`${DS.H1} text-[#0E2A33]`}>
                   Contact
                 </h1>
@@ -46,7 +43,6 @@ export function ContactPage(props: {
           <section id="contact-form" className="bg-[#F3F6F7] py-16 md:py-32">
             <div className="max-w-3xl mx-auto px-4 sm:px-6">
               <div className="mb-12 text-center">
-                <span className={`block mb-4 ${DS.EYEBROW_LIGHT}`}>CONTACT</span>
                 <h2 className={`${DS.H2} text-[#0E2A33]`}>Votre demande</h2>
                 <p className={`${DS.LEAD_LIGHT} mt-6 mx-auto`}>Devis, question technique ou candidature&nbsp;: nos équipes vous répondent sous 48 h.</p>
               </div>
@@ -222,7 +218,6 @@ export function ContactPage(props: {
           <section className="bg-white py-16 md:py-32">
             <div className="max-w-7xl mx-auto px-4 sm:px-6">
               <div className="mb-16 max-md:mb-10">
-                <span className={`block mb-4 ${DS.EYEBROW_LIGHT}`}>COORDONNÉES</span>
                 <h2 className={`${DS.H2} text-[#0E2A33]`}>Où nous trouver&nbsp;?</h2>
               </div>
               <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.3fr] gap-12 lg:gap-20 items-start">

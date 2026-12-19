@@ -22,9 +22,6 @@ export function PortfolioPage(props: {
             <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
               <div className="max-w-4xl">
                 <div className="mb-16">
-                <span className={`block mb-4 ${DS.EYEBROW_DARK}`}>
-                  PORTFOLIO
-                </span>
                 <h1 className={`${DS.H1} text-white`}>
                   Nos réalisations de façades en aluminium
                 </h1>

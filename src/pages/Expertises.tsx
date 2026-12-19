@@ -24,9 +24,6 @@ export function ExpertisesPage(props: {
             <div className="flex-1 flex flex-col max-w-7xl mx-auto px-6 w-full">
               <div className="max-w-4xl">
                 <div className="mb-16">
-                <span className={`block mb-4 ${DS.EYEBROW_LIGHT}`}>
-                  PROCESS INDUSTRIEL INTÉGRÉ
-                </span>
                 <h1 className={`${DS.H1} text-[#0E2A33]`}>
                   FABRICATION DE PIÈCES MÉTALLIQUES SUR MESURE
                 </h1>
@@ -143,7 +140,6 @@ export function ExpertisesPage(props: {
           {/* Corps de Page */}
           <div className="bg-[#F3F6F7] max-md:py-12">
             <div className="mx-auto max-w-7xl px-6 max-md:px-6 md:max-w-none md:px-0">
-            <p className={`${DS.EYEBROW_LIGHT} mb-6 md:hidden`}>Les 6 étapes</p>
             <MobileCarousel label="Les 6 étapes" tone="light" className="md:block">
             {expertisesDetails.map((exp, idx) => (
               <React.Fragment key={exp.id}>
@@ -162,9 +158,9 @@ export function ExpertisesPage(props: {
                     <div className="flex flex-col gap-4 max-md:h-full max-md:min-h-0 max-md:flex-1 md:grid md:grid-cols-1 md:items-center md:gap-16 lg:grid-cols-2 lg:gap-24">
                       <div className={`md:space-y-6 max-md:flex max-md:min-h-0 max-md:flex-1 max-md:flex-col max-md:gap-3 max-md:p-5 ${idx % 2 !== 0 ? 'lg:order-2' : ''}`}>
                         <div className="space-y-3">
-                          <span className={`mb-4 block max-md:mb-0 ${DS.EYEBROW_LIGHT}`}>
-                            {exp.tag}
-                          </span>
+                          {exp.id === 'assemblage-finitions' ? (
+                            <span className={`mb-4 block max-md:mb-0 ${DS.EYEBROW_LIGHT}`}>{exp.tag}</span>
+                          ) : null}
                           {exp.id === 'thermolaquage-plat' ? (
                             <div className="flex flex-wrap items-center gap-4">
                               <h2 className={`${DS.H2} max-md:min-h-[90px] max-md:text-[24px] max-md:leading-tight text-[#0E2A33]`}>

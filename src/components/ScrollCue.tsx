@@ -4,9 +4,9 @@ import React, { useEffect, useState } from 'react';
    Chevron fin et large, non cliquable, qui descend doucement en boucle.
    Disparaît en fondu dès le premier scroll. Immobile si "réduire les animations". */
 
-type Props = { tone?: 'dark' | 'light' };
+type Props = { tone?: 'dark' | 'light'; className?: string; style?: React.CSSProperties };
 
-export const ScrollCue: React.FC<Props> = ({ tone = 'dark' }) => {
+export const ScrollCue: React.FC<Props> = ({ tone = 'dark', className, style }) => {
   const [hidden, setHidden] = useState(false);
 
   useEffect(() => {
@@ -23,9 +23,11 @@ export const ScrollCue: React.FC<Props> = ({ tone = 'dark' }) => {
         hidden ? 'opacity-0' : 'opacity-100'
       } ${tone === 'dark' ? 'text-white/60' : 'text-[#0E2A33]/50'}`}
     >
-      <svg className="plialu-scroll-cue" width="40" height="14" viewBox="0 0 40 14" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M1 1.5 20 12.5 39 1.5" />
-      </svg>
+      <span className={className} style={style}>
+        <svg className="plialu-scroll-cue" width="40" height="14" viewBox="0 0 40 14" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M1 1.5 20 12.5 39 1.5" />
+        </svg>
+      </span>
     </span>
   );
 };

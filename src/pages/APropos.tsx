@@ -25,9 +25,6 @@ export function AProposPage(props: {
             <div className="relative z-10 flex-1 flex flex-col max-w-7xl mx-auto px-6 w-full">
               <div className="max-w-6xl">
                 <div className="mb-16">
-                <span className={`block mb-4 ${DS.EYEBROW_DARK}`}>
-                  NOTRE IDENTITÉ INDUSTRIELLE
-                </span>
                 <h1 className={`${DS.H1} text-white`}>
                   PLIALU, entreprise de<br className="max-md:hidden" />
                   pliage et thermolaquage <span className="whitespace-nowrap">près de Lyon</span>
@@ -47,7 +44,6 @@ export function AProposPage(props: {
             <div className="max-w-7xl mx-auto px-6">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-[72px] items-center">
                 <div>
-                  <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Notre ADN</p>
                   <h2 className={`${DS.H2} text-[#0E2A33]`}>Pliage et thermolaquage près de Lyon</h2>
                   <LeadText tone="light" className={`${DS.LEAD_LIGHT} mt-6`} lead={"PLIALU fabrique depuis 20 ans les pièces métalliques de l'enveloppe du bâtiment\u00A0: cassettes, bardages, précadres, profilés ITE, couvertines et habillages de façade."} rest=" Son usine intégrée de 7 000 m² près de Lyon réunit le déroulage, le pliage jusqu'à 4 m et le thermolaquage certifié Qualicoat. Pièces standard et sur mesure, pour les façadiers, architectes et bureaux d'études." />
                   <p className={`${DS.LEAD_LIGHT} mt-5`}>Nos équipes interviennent à chaque étape&nbsp;: lecture de plans, conseil matière, optimisation des tolérances, respect des délais.</p>
@@ -79,9 +75,6 @@ export function AProposPage(props: {
             <div className="max-w-7xl mx-auto px-6">
               <div className="relative flex items-center justify-between">
                 <div className="md:pr-72">
-                  <p className={`mb-4 ${DS.EYEBROW_LIGHT}`}>
-                    THERMOLAQUAGE
-                  </p>
                   <h2 className={`${DS.H2} text-[#0E2A33]`}>
                     Infinimetal, le thermolaquage Qualicoat de PLIALU
                   </h2>

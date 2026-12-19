@@ -99,6 +99,41 @@ h1, h2, h3 {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
 
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  @keyframes heroSettle {
+    from { transform: scale(1.08); }
+    to { transform: scale(1); }
+  }
+  .hero-settle {
+    transform-origin: 50% 60%;
+    animation: heroSettle 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @keyframes heroVeilIn {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+  }
+  .hero-veil-in {
+    animation: heroVeilIn 0.9s ease 0.15s both;
+  }
+
+  @keyframes heroRiseOpacity {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes heroRiseMove {
+    from { transform: translateY(18px); }
+    to { transform: translateY(0); }
+  }
+  .hero-rise {
+    animation-name: heroRiseOpacity, heroRiseMove;
+    animation-duration: 0.7s, 0.9s;
+    animation-timing-function: ease, cubic-bezier(0.16, 1, 0.3, 1);
+    animation-fill-mode: both, both;
+    animation-delay: var(--d, 0s), var(--d, 0s);
+  }
+}
+
 @keyframes plialuScrollCue { 0%, 100% { transform: translateY(0); opacity: 1; } 50% { transform: translateY(7px); opacity: .7; } }
 .plialu-scroll-cue { animation: plialuScrollCue 3.2s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .plialu-scroll-cue { animation: none; } }

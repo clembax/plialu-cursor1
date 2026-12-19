@@ -84,7 +84,6 @@ export const AproposGains: React.FC = () => {
     <section className={`${DS.SECTION} section--dark`} style={{ background: 'linear-gradient(to bottom, #071318 0%, #0b1e26 100%)' }}>
       <div className={DS.CONTAINER}>
         <div className="mb-14 max-w-3xl">
-          <p className={`${DS.EYEBROW_DARK} mb-4`}>Ce que vous y gagnez</p>
           <h2 className={`${DS.H2} text-white`}>Pourquoi choisir une usine intégrée&nbsp;?</h2>
         </div>
 
@@ -139,7 +138,6 @@ export const AproposGains: React.FC = () => {
             ))}
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,19,24,0.05)_25%,rgba(7,19,24,0.92)_78%)]" aria-hidden="true" />
             <div className="relative p-7 md:p-9" aria-live="polite">
-              <p className={`${DS.EYEBROW_DARK} mb-4`}>{cur.tab}</p>
               <h3 className="mb-3.5 max-w-[520px] font-display text-[26px] font-bold leading-[1.1] tracking-[-0.03em] text-white md:text-[30px]">{cur.title}</h3>
               {cur.id === 'delais' ? (
                 <LeadText tone="dark" className="mb-6 max-w-[520px] text-base leading-[1.65] text-white/[0.78]" lead="Déroulage, thermolaquage, pliage et assemblage se font dans nos ateliers." rest={" Aucune étape ne dépend d'un sous-traitant\u00A0: pas de délai caché entre deux prestataires."} />

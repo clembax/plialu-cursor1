@@ -20,9 +20,6 @@ export function SolutionsPage(props: {
           <section className={`relative bg-white ${DS.HERO_TOP} pb-20 min-h-[100svh] flex flex-col`}>
             <div className="relative z-30 w-full max-w-7xl mx-auto px-6">
               <div className="max-w-5xl">
-                <span className={`inline-block mb-4 ${DS.EYEBROW_LIGHT}`}>
-                  CATALOGUE B2B
-                </span>
                 <h1 className={`${DS.H1} text-[#0E2A33]`}>
                   Profilés et accessoires aluminium pour façade
                 </h1>
@@ -51,7 +48,6 @@ export function SolutionsPage(props: {
               <div className="space-y-16 max-md:space-y-10">
                 {/* En-tête section */}
                 <div>
-                  <p className={`${DS.EYEBROW_DARK} mb-4`}>Gammes</p>
                   <h2 className={`${DS.H2} text-white`}>
                     Six domaines d'application, de l'ITE aux murs-rideaux
                   </h2>
@@ -274,7 +270,6 @@ export function SolutionsPage(props: {
             <div className={DS.CONTAINER}>
               <div className="mb-16 max-md:mb-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-10">
                 <div className="max-w-3xl">
-                  <p className={`${DS.EYEBROW_LIGHT} mb-4`}>Ressources</p>
                   <h2 className={`${DS.H2} text-[#0E2A33]`}>Fiches techniques et catalogue RAL à télécharger</h2>
                   <p className={`${DS.LEAD_LIGHT} mt-6`}>Les documents PDF de PLIALU&nbsp;: plaquette de présentation, catalogue des teintes RAL, fiches techniques par domaine, guide du déroulage, fiches de la goutte d'eau et du couvre-joint extrudés, et portfolio.</p>
                 </div>
@@ -321,7 +316,7 @@ export function SolutionsPage(props: {
                     const head = (
                       <>
                         <div className="flex items-center justify-between gap-4 max-md:min-h-[25px]">
-                          <span className={`${DS.EYEBROW_LIGHT} whitespace-nowrap`}>PDF · 0{i + 1}</span>
+                          <span className={`${DS.EYEBROW_LIGHT} whitespace-nowrap`}>PDF</span>
                           {d.product ? (
                             <span className="whitespace-nowrap rounded-full bg-[#0E2A33] px-2.5 py-1 text-[11px] font-bold text-[#E2FD48]">Fiche produit</span>
                           ) : (
