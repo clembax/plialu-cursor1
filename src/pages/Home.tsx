@@ -283,11 +283,11 @@ export function HomePage(props: {
               <div aria-hidden="true" className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(14,42,51,.8) 0%, rgba(14,42,51,.72) 40%, rgba(7,19,24,.95) 100%)' }} />
               <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-between px-6 pt-7 pb-10 md:pt-14 md:pb-[72px]">
                 <img
-                  src="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,w_340/v1780589052/infini_blanc_zvlnn3.png"
-                  srcSet="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,w_170/v1780589052/infini_blanc_zvlnn3.png 170w, https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,w_340/v1780589052/infini_blanc_zvlnn3.png 340w"
-                  sizes="170px"
+                  src="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,w_440/v1780589052/infini_blanc_zvlnn3.png"
+                  srcSet="https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,w_220/v1780589052/infini_blanc_zvlnn3.png 220w, https://res.cloudinary.com/dyiup6v5x/image/upload/f_auto,q_auto,w_440/v1780589052/infini_blanc_zvlnn3.png 440w"
+                  sizes="(max-width: 767px) 180px, 220px"
                   alt="Logo Infinimetal Laquage Solutions"
-                  className="h-auto w-[170px]"
+                  className="h-auto w-[180px] md:w-[220px]"
                   loading="lazy"
                 />
                 <div className="flex flex-col items-start gap-7 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
