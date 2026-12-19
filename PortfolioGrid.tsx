@@ -160,8 +160,6 @@ const PortfolioCard: React.FC<{
   const [previewReady, setPreviewReady] = useState(false);
   const preview = project.gallery[0];
   const photoCount = getProjectImages(project).length;
-  const label = String(index + 1).padStart(2, '0');
-
   useEffect(() => {
     if (!prefersReducedMotion()) return;
     setReduceMotion(true);
@@ -217,8 +215,7 @@ const PortfolioCard: React.FC<{
         )}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[45%] bg-gradient-to-t from-[#071318]/90 via-[#071318]/40 to-transparent" />
         <div className="absolute inset-0 flex flex-col justify-between p-5">
-          <div className="pointer-events-none flex items-start justify-between gap-3">
-            <span className="text-sm font-bold tabular-nums text-white">{label}</span>
+          <div className="pointer-events-none flex items-start justify-end gap-3">
             <span className="flex gap-1 pt-1.5" aria-hidden="true">
               {Array.from({ length: photoCount }, (_, photoIndex) => (
                 <span
@@ -236,7 +233,7 @@ const PortfolioCard: React.FC<{
                 onClick={() => onOpen(project.id)}
                 className="text-left after:absolute after:inset-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2FD48]"
               >
-                {project.name}
+                {project.name.split(' · ')[0]}
               </button>
             </h3>
             <p className="pointer-events-none mt-1 text-sm text-white/50">

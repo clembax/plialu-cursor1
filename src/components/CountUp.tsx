@@ -40,7 +40,7 @@ export function CountUp({ value, className }: CountUpProps) {
       observer = undefined;
       const start = performance.now();
       const tick = (now: number) => {
-        const progress = Math.min(1, (now - start) / 1300);
+        const progress = Math.min(1, (now - start) / 1000);
         const eased = 1 - (1 - progress) ** 3;
         setDisplay(value * eased);
         if (progress < 1) frame = requestAnimationFrame(tick);
@@ -49,11 +49,11 @@ export function CountUp({ value, className }: CountUpProps) {
       frame = requestAnimationFrame(tick);
     };
 
-    const visibleRatio = () => {
+    const inTriggerZone = () => {
       const box = element.getBoundingClientRect();
-      if (box.height <= 0) return 0;
-      const visible = Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0);
-      return Math.max(0, visible) / box.height;
+      if (box.height <= 0) return false;
+      const limit = window.innerHeight * 0.8;
+      return box.top >= 0 && box.bottom <= limit && box.left >= 0 && box.right <= window.innerWidth;
     };
 
     const arm = () => {
@@ -65,15 +65,16 @@ export function CountUp({ value, className }: CountUpProps) {
       }
       if (played) return;
       stop();
-      if (visibleRatio() >= 0.6) {
-        played = true;
+      if (inTriggerZone()) {
+        play();
         return;
       }
+      setDisplay(0);
       observer = new IntersectionObserver(
         ([entry]) => {
-          if (entry.intersectionRatio >= 0.6) play();
+          if (entry.isIntersecting && entry.intersectionRatio >= 1) play();
         },
-        { threshold: 0.6 },
+        { rootMargin: '0px 0px -20% 0px', threshold: 1 },
       );
       observer.observe(element);
     };

@@ -5,8 +5,8 @@ export const BTN_SECONDARY_LIGHT = `${btnBase} bg-transparent border border-[#0E
 export const BTN_SECONDARY_DARK = `${btnBase} bg-transparent border border-white text-white font-semibold hover:bg-white hover:text-[#0E2A33] hover:border-transparent`;
 export const BTN_COMPACT = 'inline-flex items-center rounded-full px-5 py-2 text-xs leading-4 font-sans font-semibold bg-[#E2FD48] text-[#0E2A33] shadow-[0_0_30px_rgba(226,253,72,0.15)] transition-colors duration-150 hover:bg-[#D4ED3F]';
 
-export const ACTION_DARK = 'group inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-widest text-[#E2FD48] hover:text-white transition-colors duration-150';
-export const ACTION_LIGHT = 'group inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-widest text-[#0E2A33] transition-colors duration-150';
+export const ACTION_DARK = 'group inline-flex items-center gap-3 font-sans text-[15px] font-semibold text-white hover:text-white/80 transition-colors duration-150';
+export const ACTION_LIGHT = 'group inline-flex items-center gap-3 font-sans text-[15px] font-semibold text-[#0E2A33] hover:text-[#0E2A33]/70 transition-colors duration-150';
 export const ACTION_ARROW = 'transition-transform duration-150 group-hover:translate-x-2';
 
 export const LINK_DARK = 'text-sm font-medium text-white/50 hover:text-[#E2FD48] transition-colors duration-150';

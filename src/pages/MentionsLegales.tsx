@@ -12,7 +12,7 @@ export function MentionsLegalesPage() {
                 
                 className={`${DS.ACTION_DARK} mb-14`}
               >
-                &larr; RETOUR À L'ACCUEIL
+                &larr; Retour à l'accueil
               </Link>
               <h1 className={`${DS.H1_DETAIL} text-white`}>Mentions légales</h1>
               <div className="prose prose-invert max-w-none text-white/[0.78] leading-[1.65]">
